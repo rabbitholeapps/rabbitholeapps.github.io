@@ -38,7 +38,7 @@ Depending on how you use Tō3, we may process:
 
 ### 3.1 Account and profile
 
-- **Authentication identifiers** (Firebase Authentication user ID).
+- **User ID** (Firebase Authentication user ID), linked to your account so we can authorize rooms, entitlements, moderation, and App Store / Stripe purchase binding.
 - **Sign-in provider data** when you use **Google** or **Apple** (for example, email address, display name, and profile photo if the provider shares them).
 - **Profile fields you add** (for example, display name, optional profile photo).
 - **Phone number** if you choose to verify a phone number on your profile (used for host discovery when you opt in).
@@ -53,7 +53,7 @@ Depending on how you use Tō3, we may process:
 
 ### 3.3 Real-time audio and optional recordings
 
-When you participate in a live session, **audio is processed in real time** through our real-time communications infrastructure (**LiveKit** and related services) to deliver the session.
+When you participate in a live session, **your voice audio (user content)** is processed in real time through our real-time communications infrastructure (**LiveKit** and related services) to deliver the session. That audio is for live communication; it is not stored as a full-room recording unless a host opts into the recording control below.
 
 An eligible primary host may opt to record **only their own microphone** when taking a session live. The control is off until they turn on **Record my microphone**. Tō3 shows **Starting recording…** to that host while capture starts and **Recording primary host audio** to everyone in the room while a new recording is active. Older sessions that were already recording more than one microphone may still show **This event is being recorded** until they end. The file is one MP3 in our Google Cloud / Firebase Storage infrastructure. Event hosts and co-hosts may download it through a short-lived link; listeners do not receive recording access through the App.
 
@@ -74,13 +74,13 @@ The App may store **limited preferences** on your device (for example, sign-in s
 
 ### 3.5 Diagnostics and analytics
 
-- **Crash and stability data** (Firebase Crashlytics).
-- **Product analytics** (Firebase Analytics / Google Analytics for Firebase) to understand aggregate usage and improve the App.
+- **Crash and stability data** (Firebase Crashlytics), used to diagnose failures and improve reliability (analytics / diagnostics—not advertising).
+- **Product analytics** (Firebase Analytics / Google Analytics for Firebase) to understand aggregate usage and improve the App. These SDKs may process **device-level identifiers** needed for crash attribution and analytics.
 - **Push notification tokens** (Firebase Cloud Messaging) when you enable notifications.
 
 ### 3.6 Payments
 
-On iOS, subscriptions may be purchased through **Apple In-App Purchase**. iOS also offers Tō3 web checkout when the App Store account's storefront is the United States. Android uses web checkout and does not use Google Play Billing. Web subscriptions and day passes are processed through **Stripe**. Apple or Stripe collects and processes the payment details; Tō3 receives transaction identifiers, product, subscription status, renewal/expiration information, and limited account-linking data needed to verify and grant paid features. Tō3 does not receive full card details from Apple or Stripe. If the in-app sponsor strip for **Legacy Ecowear** is enabled, it is a static link that opens that site in the browser. Tō3 does not add a tracking pixel or extra analytics call for that tap.
+On iOS, subscriptions may be purchased through **Apple In-App Purchase**. iOS also offers Tō3 web checkout when the App Store account's storefront is the United States. Android uses web checkout and does not use Google Play Billing. Web subscriptions and day passes are processed through **Stripe**. Apple or Stripe collects and processes the payment details; Tō3 receives and retains **purchase / subscription history** needed to run the App—transaction identifiers, product, subscription status, renewal/expiration information, and limited account-linking data (including binding to your User ID)—to verify and grant paid features. Tō3 does not receive full card details from Apple or Stripe. If the in-app sponsor strip for **Legacy Ecowear** is enabled, it is a static link that opens that site in the browser. Tō3 does not add a tracking pixel or extra analytics call for that tap.
 
 ### 3.7 Location
 
