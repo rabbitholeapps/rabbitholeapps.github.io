@@ -67,8 +67,9 @@ With your permission, the App may access:
 
 - **Microphone**: required for hosts and participants who publish audio in a live room.
 - **Contacts**: only when you use **Pick from contacts** to invite hosts. The App opens the system contact picker; we receive only the phone number or email you select for lookup—not your full address book in the background. iOS does not require a separate contacts permission for that one-shot picker.
-- **Photo library**: only when you choose to add a profile or event image.
 - **Notifications**: the system permission prompt appears when you tap **Notify me when live**, so we can alert you when that session starts.
+
+The App does **not** access the camera or photo library. Profile images from Google or Apple Sign-In may still appear when the provider shares them; the App does not let you pick or upload event cover photos.
 
 The App may store **limited preferences** on your device (for example, sign-in state or UI choices).
 
