@@ -9,7 +9,7 @@ order: 1
 
 # End User License Agreement for Tō3
 
-_Last updated: 9 November 2026_
+_Last updated: 26 November 2026_
 
 This End User License Agreement (“**Agreement**”) is between you (“**you**” or “**User**”) and **Rabbit Hole Apps** (“**we**,” “**us**,” or “**our**”) for the **Tō3** mobile application (“**Tō3**” or the “**App**”).
 
@@ -61,7 +61,7 @@ You are responsible for activity under your account and for keeping your device 
 
 Tō3 lets you create and participate in **events**, **sessions**, and related content (for example, titles, schedules, display names, invites, and participation metadata) (“**User Content**”). When you host or join a live session, the App uses your device **microphone** to send audio in real time.
 
-You retain ownership of your User Content. By submitting User Content or participating in a session, you grant us a worldwide, non-exclusive, royalty-free license to use, host, store, reproduce, display, transmit, and analyze that content as needed to **operate, provide, secure, and improve Tō3**, and—for optional event recordings and related metadata—to **research communication practices**, **develop communication frameworks and training materials**, and **develop, evaluate, and improve AI models and tools** that support those purposes (including through contracted processors).
+You retain ownership of your User Content. By submitting User Content or participating in a session, you grant us a worldwide, non-exclusive, royalty-free license to use, host, store, reproduce, display, and transmit that content as needed to **operate, provide, secure, and improve Tō3**. Identifiable event recordings are kept for host download of that session. We do not send them to third-party AI training. A future research or AI use of an identifiable recording would require a separate explicit opt-in that is not part of this release.
 
 You represent that:
 
@@ -71,23 +71,27 @@ You represent that:
 
 We may remove User Content or suspend access that violates this Agreement, applicable law, or creates risk to users or the service.
 
-**Audio and recording:** Live audio is processed in real time to deliver sessions. An eligible primary host may opt to record a session when taking it live. Tō3 displays a persistent notice while recording is active. If you remain in the room, your transmitted audio may be included in the recording and may be used as described above and in the Privacy Policy; leave the room if you do not want your audio recorded.
+**Audio and recording:** Live audio is processed in real time to deliver sessions. An eligible primary host may opt to record **only their own microphone** when taking a session live. Tō3 displays a recording indicator while that capture is active. Other participants are not added to a new recording.
+
+**Zero tolerance.** There is no tolerance for objectionable content or abusive users. You can report content and block users in the App. We review reports with a target of acting within 24 hours, including removing violating content and suspending or ejecting the responsible account. Contact [rabbitholeapps26@gmail.com](mailto:rabbitholeapps26@gmail.com).
 
 ### 5.1 Recordings, shared events, and account deletion
 
 When an account is deleted, Tō3 deletes a stored event recording when the deleted account was the event's sole host. If an event had other hosts, its shared recording may remain available to eligible remaining hosts and operational ownership of the event may be transferred to one of them. Tō3 removes the deleted account's identifiers from the shared event, but a room-composite recording may still contain that person's voice. A deleted user or remaining host may contact [rabbitholeapps26@gmail.com](mailto:rabbitholeapps26@gmail.com) to request exceptional removal of a shared recording.
 
-Account deletion cancels active web subscriptions without proration and forfeits remaining paid access, subject to the billing terms. Records may be retained when required for legal, security, fraud-prevention, tax, or payment-processing obligations.
+Account deletion cancels active **Stripe** web subscriptions without proration and forfeits remaining Tō3 paid access, subject to the billing terms. Deleting a Tō3 account does **not** cancel an **Apple App Store** subscription. Cancel Apple billing in your Apple ID subscription settings to stop future renewal charges. The App warns about this and offers Apple’s subscription management action before deletion. Records may be retained when required for legal, security, fraud-prevention, tax, or payment-processing obligations.
 
 ---
 
 ## 6. Subscriptions and paid features
 
-Some Tō3 features require a **paid subscription** (for example, higher host or listener limits). **Purchases are completed on our website** (not inside the App’s in-app purchase flow). The App reads your entitlement status from our backend after you subscribe with the same account.
+Some Tō3 features require a **paid subscription** (for example, higher host or listener limits).
 
-- **Billing** is handled by **Stripe** on our website. Card and billing data you provide at checkout are subject to [Stripe’s Privacy Policy](https://stripe.com/privacy).
-- **Auto-renewal:** Recurring plans renew automatically until you cancel through our billing management page (Stripe Customer Portal), linked from our website and described in the App.
-- **Refunds** follow our published refund policy and applicable store or payment-processor rules.
+- **iOS — Apple In-App Purchase:** Pro+ auto-renewable subscriptions may be purchased in the App through Apple. Price, length, and currency are shown by StoreKit before you confirm. Payment is charged to your Apple ID. Subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period in your Apple ID subscription settings (or via Manage subscription in the App). You can **Restore purchases** in the App. Apple’s refund rules apply.
+- **iOS — web checkout (United States storefront only):** When your App Store storefront is the United States, the App may also offer website checkout through **Stripe** for the same account.
+- **Android / web:** Purchases use our website via **Stripe**. Android does not use Google Play Billing. Card and billing data at Stripe checkout are subject to [Stripe’s Privacy Policy](https://stripe.com/privacy). Cancel or change a Stripe plan through the billing portal linked from the App or website.
+
+The App reads your entitlement status from our backend after you subscribe with the same account. Active access from Apple or Stripe blocks purchasing the other way on the same account to avoid duplicate billing.
 
 Free-tier limits, session caps, and feature availability may change; we will not reduce material paid entitlements during an active paid period without notice required by law.
 
@@ -149,7 +153,7 @@ This Agreement remains in effect until terminated. We may suspend or terminate y
 
 You may delete your account in the App where that feature is offered. Upon termination, stop using Tō3 and delete all copies from your devices. Sections that by their nature should survive will survive termination.
 
-Deleting your account immediately cancels active billing and forfeits remaining paid access without proration. If you want to retain access through the end of a billing period, cancel renewal through our website without deleting your account, as described in the App and Privacy Policy.
+Deleting your account forfeits remaining Tō3 paid access and immediately cancels active **Stripe** billing without proration. It does **not** cancel an **Apple** subscription—cancel that in Apple’s settings first if you do not want future charges. If you want to keep access through the end of a period without deleting your account, cancel renewal in Apple settings or the Stripe portal instead.
 
 ---
 

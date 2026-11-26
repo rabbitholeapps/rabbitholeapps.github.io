@@ -9,7 +9,7 @@ order: 2
 
 # Privacy Policy for Tō3
 
-_Last updated: 9 November 2026_
+_Last updated: 26 November 2026_
 
 Tō3 (“**we**,” “**our**,” or “**us**”) is published by **Rabbit Hole Apps**. This Privacy Policy explains how we collect, use, share, and protect information when you use the **Tō3** mobile application and related websites (for example, plan selection and billing pages).
 
@@ -42,6 +42,8 @@ Depending on how you use Tō3, we may process:
 - **Sign-in provider data** when you use **Google** or **Apple** (for example, email address, display name, and profile photo if the provider shares them).
 - **Profile fields you add** (for example, display name, optional profile photo).
 - **Phone number** if you choose to verify a phone number on your profile (used for host discovery when you opt in).
+- **Terms acceptance** (`acceptedTermsVersion` and the time you accepted) when you agree to the current Terms of Use and EULA.
+- **Reports and blocks** you submit, including the reason, optional note, related event, and the account you block. Reports are visible to Tō3 moderators. Your block list is visible to you.
 
 ### 3.2 Event and session data
 
@@ -53,20 +55,20 @@ Depending on how you use Tō3, we may process:
 
 When you participate in a live session, **audio is processed in real time** through our real-time communications infrastructure (**LiveKit** and related services) to deliver the session.
 
-An eligible primary host may opt to record a session when taking it live. Tō3 displays a persistent notice to everyone in the room while recording is active. The resulting room-composite audio is stored as an MP3 in our Google Cloud / Firebase Storage infrastructure. Event hosts and co-hosts may download it through a short-lived link; listeners do not receive recording access through the App.
+An eligible primary host may opt to record **only their own microphone** when taking a session live. The control is off until they turn on **Record my microphone**. Tō3 shows **Starting recording…** to that host while capture starts and **Recording primary host audio** to everyone in the room while a new recording is active. Older sessions that were already recording more than one microphone may still show **This event is being recorded** until they end. The file is one MP3 in our Google Cloud / Firebase Storage infrastructure. Event hosts and co-hosts may download it through a short-lived link; listeners do not receive recording access through the App.
 
-If you do not want your audio included in an active recording, leave the room. Hosts are responsible for using recording in accordance with applicable law and any event or organization rules.
+If you do not want your audio included, do not turn recording on, or leave the room if you are the host who opted in. Other people in the room are not added to a new recording. Hosts are responsible for using recording in accordance with applicable law and any event or organization rules.
 
-**Secondary uses of recordings.** When a session is recorded, we may also use the resulting audio (and related session metadata such as roles or timing) to **research and improve live communication practices**, to **develop communication frameworks and training materials**, and to **develop, evaluate, and improve artificial-intelligence (AI) models and tools** that support those purposes. We may use service providers under contract—including AI and cloud processors—to help with that work. We do **not** sell recordings for third-party advertising. Where practical, we prefer aggregated or de-identified analysis; a composite recording may still include identifiable voices of people who spoke while recording was active.
+**How recordings are used.** A recording exists so the event's hosts can download that session. We do not send identifiable recordings to third-party AI training, and we do not use them to train AI models. We do not sell recordings. If a future feature would use an identifiable recording for research or AI, it will require a separate explicit opt-in and a way to withdraw that choice before it is turned on. That opt-in is not part of this release.
 
 ### 3.4 Device permissions and on-device data
 
 With your permission, the App may access:
 
 - **Microphone**: required for hosts and participants who publish audio in a live room.
-- **Contacts**: only when you use **Browse contacts** to invite hosts; we read contact entries you select for lookup, not your full address book in the background.
+- **Contacts**: only when you use **Pick from contacts** to invite hosts. The App opens the system contact picker; we receive only the phone number or email you select for lookup—not your full address book in the background. iOS does not require a separate contacts permission for that one-shot picker.
 - **Photo library**: only when you choose to add a profile or event image.
-- **Notifications**: if you opt in, to deliver alerts you request (for example, when a session goes live).
+- **Notifications**: the system permission prompt appears when you tap **Notify me when live**, so we can alert you when that session starts.
 
 The App may store **limited preferences** on your device (for example, sign-in state or UI choices).
 
@@ -76,9 +78,9 @@ The App may store **limited preferences** on your device (for example, sign-in s
 - **Product analytics** (Firebase Analytics / Google Analytics for Firebase) to understand aggregate usage and improve the App.
 - **Push notification tokens** (Firebase Cloud Messaging) when you enable notifications.
 
-### 3.6 Payments (website)
+### 3.6 Payments
 
-Subscriptions and day passes are purchased on our **website** via **Stripe**. **We do not process card payments inside the iOS or Android app.** Stripe collects payment and billing details according to [Stripe’s Privacy Policy](https://stripe.com/privacy). We receive subscription status and customer identifiers needed to grant paid features in the App.
+On iOS, subscriptions may be purchased through **Apple In-App Purchase**. iOS also offers Tō3 web checkout when the App Store account's storefront is the United States. Android uses web checkout and does not use Google Play Billing. Web subscriptions and day passes are processed through **Stripe**. Apple or Stripe collects and processes the payment details; Tō3 receives transaction identifiers, product, subscription status, renewal/expiration information, and limited account-linking data needed to verify and grant paid features. Tō3 does not receive full card details from Apple or Stripe. If the in-app sponsor strip for **Legacy Ecowear** is enabled, it is a static link that opens that site in the browser. Tō3 does not add a tracking pixel or extra analytics call for that tap.
 
 ### 3.7 Location
 
@@ -92,10 +94,9 @@ We use information to:
 
 - Provide, secure, and improve Tō3.
 - Authenticate users and authorize access to events and rooms.
-- Operate live audio sessions, optional recordings and host downloads, and related notifications.
-- Research communication practices and develop communication frameworks and training materials from optional event recordings and related metadata.
-- Develop, evaluate, and improve AI models and tools that support those communication frameworks and the Service, including through contracted processors where needed.
-- Process subscriptions and entitlements (via Stripe and our servers).
+- Operate live audio sessions, optional primary-host recordings and host downloads, and related notifications.
+- Review reports of objectionable content or abusive users, hide blocked people from the reporting user's own lists and inbound audio, and suspend accounts or remove events that violate the Terms.
+- Process and verify subscriptions and entitlements (via Apple, Stripe, and our servers).
 - Diagnose crashes and understand aggregate usage.
 - Comply with law and enforce our [EULA](/apps/to3/eula/) when necessary.
 
@@ -110,9 +111,9 @@ We use service providers that process data on our behalf, including:
 | **Google Firebase / Google Cloud** | Authentication, database, storage, messaging, analytics, crash reporting, remote configuration, and recording-file storage |
 | **LiveKit** | Real-time audio session and recording infrastructure |
 | **Stripe** | Web checkout, subscriptions, and billing portal |
+| **Apple** | iOS In-App Purchase, subscription status, and Sign in with Apple token revocation when that account is deleted |
 | **Google Places** | Optional address suggestions when creating events |
 | **Google / Apple** | Sign-in |
-| **AI / analysis processors (as used)** | Contracted tools that help us research recordings, develop communication frameworks, or train/evaluate AI models for those purposes |
 
 We **do not sell** your personal information as “sale” is commonly understood under **CCPA/CPRA**. We **do not show third-party advertising** in Tō3.
 
@@ -125,7 +126,7 @@ We may disclose information if required by law or to protect rights, safety, and
 Where the **GDPR** applies, we rely on:
 
 - **Contract**: providing the service you requested.
-- **Legitimate interests**: security, fraud prevention, debugging, aggregate analytics, product research, communication-framework development, and AI model development or evaluation using optional recordings where permitted.
+- **Legitimate interests**: security, fraud prevention, debugging, aggregate analytics, and reviewing reports of abuse.
 - **Consent**: where required (for example, optional notifications, contacts access, or recording consent required by local law).
 
 You may withdraw consent where applicable without affecting the lawfulness of processing before withdrawal.
@@ -138,7 +139,7 @@ Depending on your region, you may have the right to **access**, **correct**, **d
 
 **California residents (CCPA/CPRA):** We do not sell personal information. You may request access to or deletion of personal information we hold. Contact us at the email below.
 
-To **delete your account**, use **Profile → Delete account** in the App or email us. Deleting your account cancels active web subscriptions and forfeits remaining paid time as described in our billing terms.
+To **delete your account**, use **Profile → Delete account** in the App or email us. Deleting your account cancels active **Stripe** web subscriptions and forfeits remaining Tō3 paid access as described in our billing terms. It does **not** cancel an **Apple App Store** subscription; cancel that subscription through Apple before deletion if you do not want it to renew.
 
 We will verify requests and respond within the time required by applicable law.
 
@@ -148,9 +149,9 @@ We will verify requests and respond within the time required by applicable law.
 
 We retain information as long as needed to provide Tō3 and for legitimate business needs (for example, security, backups, and legal compliance). Tō3 does not currently apply a general automatic retention deadline to all optional event recordings. Event hosts may request removal of a recording by emailing us.
 
-When you delete your account, we cancel active subscriptions, delete your Firebase Authentication account and profile, and remove your account identifier from active event, participant, download-ticket, and organization records. If you created a shared event, Tō3 transfers operational ownership to an eligible remaining host when possible; otherwise the event is archived and its creator is anonymized.
+When you delete your account, we cancel active **Stripe** web subscriptions, remove Tō3's App Store transaction mapping without cancelling Apple billing, delete your Firebase Authentication account and profile, and remove your account identifier from active event, participant, download-ticket, and organization records. If you created a shared event, Tō3 transfers operational ownership to an eligible remaining host when possible; otherwise the event is archived and its creator is anonymized.
 
-If you were the sole host of an event, Tō3 stops any recording still in progress and deletes that event's stored MP3 before completing account deletion. A recording from an event with other hosts may remain because those hosts continue to have an interest in the shared event. We remove your account identifiers from the shared event, but the composite audio may still contain your **voice** if you spoke while recording was active. Contact [rabbitholeapps26@gmail.com](mailto:rabbitholeapps26@gmail.com) to request exceptional removal of a shared recording. Some records may be retained where law requires.
+If you were the sole host of an event, Tō3 stops any recording still in progress and deletes that event's stored MP3 before completing account deletion. A recording from an event with other hosts may remain because those hosts continue to have an interest in the shared event. We remove your account identifiers from the shared event, but the recording may still contain your **voice** if you opted in and spoke while recording was active. We also delete your block list and reports you filed. Contact [rabbitholeapps26@gmail.com](mailto:rabbitholeapps26@gmail.com) to request exceptional removal of a shared recording. Some records, including moderation records needed to enforce a suspension, may be retained where law or safety requires.
 
 ---
 

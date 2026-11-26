@@ -9,7 +9,7 @@ order: 5
 
 # Delete your Tō3 account and data
 
-_Last updated: 9 November 2026_
+_Last updated: 26 November 2026_
 
 Tō3 uses a **cloud account** (Firebase Authentication) and stores **profile and event-related data** in our backend so the service can work across devices. This page explains how to remove that data.
 
@@ -19,7 +19,7 @@ Tō3 uses a **cloud account** (Firebase Authentication) and stores **profile and
 2. Tap **Delete account**.
 3. Read the warning, then confirm by typing **DELETE**.
 
-This permanently removes your Firebase Authentication account and Tō3 profile, cancels active billing, and removes your account identifier from active event, participant, download-ticket, and organization records. It also **forfeits** any remaining paid time, as described in our [Privacy Policy](../privacy/) and [Terms of Use](../terms/). The shared-event and recording exceptions are described below.
+This permanently removes your Firebase Authentication account and Tō3 profile, cancels active Stripe billing, and removes your account identifier from active event, participant, download-ticket, and organization records. If the account used Sign in with Apple, deletion also asks Apple to revoke that token; a Google-only account skips that step. It **forfeits** any remaining paid time, as described in our [Privacy Policy](../privacy/) and [Terms of Use](../terms/). Deleting the account does not cancel an Apple subscription. The shared-event and recording exceptions are described below.
 
 ## Option 2: Request deletion by email
 
@@ -49,7 +49,7 @@ To request exceptional removal of a shared recording, email [rabbitholeapps26@gm
 
 - If you need a **record** of something (schedules, contacts), save it outside the app first. We may not be able to recover data after deletion.
 - If you only want to **stop using** Tō3, you can **sign out** and uninstall; that does not automatically delete cloud data. Use the steps above if you want the account removed.
-- To **cancel a subscription** without deleting your account, use the billing management link in the app or on our website.
+- To **cancel a subscription** without deleting your account: for **Apple**, use Manage subscription in the App or your Apple ID subscription settings; for **Stripe**, use the billing management link in the App or on our website.
 
 ## Questions
 

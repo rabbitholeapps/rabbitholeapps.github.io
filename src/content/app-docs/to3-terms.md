@@ -9,7 +9,7 @@ order: 3
 
 # Terms of Use for Tō3
 
-_Last updated: 9 November 2026_
+_Last updated: 26 November 2026_
 
 These Terms of Use (“**Terms**”) are a legal agreement between you (“**you**”) and **Justin Xavier Hale, doing business as Rabbit Hole Apps** (“**we**,” “**us**,” or “**our**”) for the **Tō3** mobile application, related websites (including plan selection and billing pages), and services we provide in connection with Tō3 (collectively, the “**Service**”).
 
@@ -67,7 +67,7 @@ You are responsible for activity under your account. You may **delete your accou
 
 The Service lets you create and share **User Content**, including event titles, schedules, venue text, display names, invites, optional images, participation in **live audio sessions**, and audio included in an optional event recording.
 
-You **retain ownership** of your User Content. By submitting User Content or joining a session, you grant us a worldwide, non-exclusive, royalty-free license to host, store, reproduce, display, transmit, analyze, and otherwise use that content to **operate, provide, secure, and improve the Service**, and—for optional event recordings and related metadata—to **research communication practices**, **develop communication frameworks and training materials**, and **develop, evaluate, and improve AI models and tools** that support those purposes (including through contracted processors). Examples include showing your display name in a room, routing audio through our infrastructure, and studying recorded sessions to improve crew communication guidance.
+You **retain ownership** of your User Content. By submitting User Content or joining a session, you grant us a worldwide, non-exclusive, royalty-free license to host, store, reproduce, display, transmit, and otherwise use that content to **operate, provide, secure, and improve the Service**. Examples include showing your display name in a room and routing audio through our infrastructure. Identifiable event recordings are kept for host download of that session. We do not send them to third-party AI training. A future research or AI use of an identifiable recording would require a separate explicit opt-in that is not part of this release.
 
 You represent that:
 
@@ -75,7 +75,7 @@ You represent that:
 - Your User Content does not violate law or third-party rights.
 - Your use of the microphone and participation in sessions complies with applicable law and any rules of the event or organization you serve.
 
-**Live audio** is processed in real time. An eligible primary host may opt to record a session when taking it live. Tō3 displays a persistent notice in the room while recording is active. If you remain in the room, your transmitted audio may be included in the recording; leave the room if you do not want your audio recorded.
+**Live audio** is processed in real time. An eligible primary host may opt to record **only their own microphone** when taking a session live. Tō3 shows a recording indicator in the room while that capture is active. Other participants are not added to a new recording.
 
 Hosts must use recording only when permitted by applicable law and any event, league, workplace, or organization rules. Hosts are responsible for any additional notice or consent required in their jurisdiction. Event hosts and co-hosts may download a completed recording; listeners do not receive recording access through the App.
 
@@ -83,7 +83,7 @@ Hosts must use recording only when permitted by applicable law and any event, le
 
 When an account is deleted, Tō3 deletes a stored event recording when the deleted account was the event's sole host. If an event had other hosts, its shared recording may remain available to eligible remaining hosts and operational ownership of the event may be transferred to one of them. Tō3 removes the deleted account's identifiers from the shared event, but a room-composite recording may still contain that person's voice. A deleted user or remaining host may contact [rabbitholeapps26@gmail.com](mailto:rabbitholeapps26@gmail.com) to request exceptional removal of a shared recording.
 
-Account deletion cancels active web subscriptions without proration and forfeits remaining paid access, subject to the billing terms. Records may be retained when required for legal, security, fraud-prevention, tax, or payment-processing obligations.
+Account deletion cancels active **Stripe** web subscriptions without proration and forfeits remaining Tō3 paid access, subject to the billing terms. Deleting a Tō3 account does **not** cancel an **Apple App Store** subscription—cancel that in Apple’s subscription settings if you do not want future renewal charges. Records may be retained when required for legal, security, fraud-prevention, tax, or payment-processing obligations.
 
 ### 5.2 Acceptable use
 
@@ -95,6 +95,8 @@ You may not use the Service to:
 - Interfere with live sessions or other users’ use of the Service.
 - Reverse engineer or misuse the App except where applicable law allows.
 
+**Zero tolerance.** There is no tolerance for objectionable content or abusive users. You can report an event, a host, or another participant, and you can block another user. A block hides that person's events from your lists and mutes their inbound audio for you. We review reports with a target of acting within 24 hours, including removing violating content and suspending or ejecting the account responsible. Contact [rabbitholeapps26@gmail.com](mailto:rabbitholeapps26@gmail.com).
+
 We may remove User Content or suspend or terminate accounts that violate these Terms, create risk, or are required by law.
 
 ---
@@ -103,7 +105,7 @@ We may remove User Content or suspend or terminate accounts that violate these T
 
 Some features require a **Pro+ plan** rather than the Free plan.
 
-**Important:** Tō3 does **not** sell subscriptions through Apple or Google in-app purchase at launch. You purchase on our **website** via **Stripe** using the same account you use in the App. The App reads your entitlement from our servers after payment.
+**iOS** may purchase Pro+ through **Apple In-App Purchase**. iOS web checkout through **Stripe** is offered only when the App Store account's storefront is the United States. **Android** purchases on the website via **Stripe** and does not use Google Play Billing. The App reads your entitlement from our servers after payment. Deleting an account that signed in with Apple also revokes that Sign in with Apple token. Deleting an account does not cancel an Apple subscription; cancel that in Apple's subscription settings if you do not want it to renew. Stripe subscriptions are cancelled when the account is deleted.
 
 ### 6.1 Plans
 
@@ -116,11 +118,16 @@ Prices and features are shown on our pricing page and in the App before you chec
 
 ### 6.2 Auto-renewal
 
-**Recurring subscriptions renew automatically** until you cancel. You authorize us (through Stripe) to charge your payment method each billing period at the then-current price unless you cancel.
+**Recurring subscriptions renew automatically** until you cancel.
+
+- **Apple:** Charged to your Apple ID at the price shown before purchase. Renews unless you cancel at least 24 hours before the period ends in Apple ID subscription settings (or Manage subscription in the App).
+- **Stripe:** You authorize us (through Stripe) to charge your payment method each billing period at the then-current price unless you cancel in the billing portal.
 
 ### 6.3 Cancellation and refunds
 
-**Cancel in our billing portal** (linked from our website and the App as “Manage billing”):
+**Apple In-App Purchase:** Cancel or manage renewal in your Apple ID subscription settings or via **Manage subscription** in the App. Apple’s refund process applies. Use **Restore purchases** in the App if you reinstall or change devices.
+
+**Stripe (web / Android, and eligible iOS U.S. web checkout):** Cancel in our billing portal (linked from the website and the App as “Manage billing”):
 
 | Plan type | When you cancel (not delete account) |
 |-----------|--------------------------------------|
@@ -128,13 +135,13 @@ Prices and features are shown on our pricing page and in the App before you chec
 | **Season / yearly** | We may issue a **prorated refund** for unused time, as configured in our Stripe Customer Portal and described at checkout. |
 | **Day pass** | One-time purchase; access lasts **24 hours from purchase**; **non-refundable**. |
 
-**Delete account:** You may delete your account anytime in the App. Deletion **forfeits** any remaining paid time, **immediately cancels** active subscriptions, and does not entitle you to a refund for unused time. To keep access through the end of a monthly period without deleting your account, **cancel in Manage billing** instead.
+**Delete account:** You may delete your account anytime in the App. Deletion **forfeits** remaining Tō3 paid access, **immediately cancels** active **Stripe** subscriptions, and does **not** cancel an **Apple** subscription. Cancel Apple billing separately if you do not want it to renew. Deletion does not entitle you to a refund for unused time. To keep access through the end of a period without deleting your account, cancel renewal in Apple settings or Manage billing instead.
 
-Chargebacks and payment disputes are handled under Stripe and card-network rules.
+Chargebacks and payment disputes for Stripe purchases are handled under Stripe and card-network rules. Apple purchases follow Apple’s rules.
 
 ### 6.4 Changes to pricing
 
-We may change plan prices or features for **new** purchases. We will not reduce material paid entitlements during an active paid period without notice required by law. Price changes for renewals will be communicated as required by applicable law and Stripe’s policies.
+We may change plan prices or features for **new** purchases. We will not reduce material paid entitlements during an active paid period without notice required by law. Price changes for renewals will be communicated as required by applicable law and by Apple or Stripe, as applicable.
 
 ---
 
@@ -174,7 +181,7 @@ If you send suggestions, ideas, bug reports, or other feedback about the Service
 
 ## 10. Third-party services and links
 
-The Service relies on third parties (for example, **Google Firebase**, **LiveKit**, **Stripe**, **Google Places**, and sign-in providers). Their terms and privacy policies apply to their processing.
+The Service relies on third parties (for example, **Google Firebase**, **LiveKit**, **Stripe**, **Apple** for In-App Purchase and Sign in with Apple, **Google Places**, and sign-in providers). Their terms and privacy policies apply to their processing.
 
 The App may show **branding for affiliated partners** (for example, official apparel). Tapping partner branding may open an external website. That is **not third-party advertising** and we do not use ad networks in Tō3.
 
