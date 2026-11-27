@@ -9,7 +9,7 @@ order: 1
 
 # End User License Agreement for Tō3
 
-_Last updated: 26 November 2026_
+_Last updated: 27 November 2026_
 
 This End User License Agreement (“**Agreement**”) is between you (“**you**” or “**User**”) and **Rabbit Hole Apps** (“**we**,” “**us**,” or “**our**”) for the **Tō3** mobile application (“**Tō3**” or the “**App**”).
 
@@ -51,7 +51,7 @@ Tō3 is distributed through the **Apple App Store** and/or **Google Play Store**
 
 ## 4. Accounts and sign-in
 
-Tō3 requires an account. You may sign in with **Google** or **Sign in with Apple**, as offered in the App.
+You need an account to create events, join live sessions, host, purchase plans, or use other account-linked features. Guests may browse public event listings in the App without signing in, and a **UI preview** may show sample screens without live audio or billing. You may sign in with **Google** or **Sign in with Apple**, as offered in the App.
 
 You are responsible for activity under your account and for keeping your device and sign-in credentials secure. Notify us promptly if you believe your account has been compromised.
 

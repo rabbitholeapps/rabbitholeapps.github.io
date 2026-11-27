@@ -9,7 +9,7 @@ order: 3
 
 # Terms of Use for Tō3
 
-_Last updated: 26 November 2026_
+_Last updated: 27 November 2026_
 
 These Terms of Use (“**Terms**”) are a legal agreement between you (“**you**”) and **Justin Xavier Hale, doing business as Rabbit Hole Apps** (“**we**,” “**us**,” or “**our**”) for the **Tō3** mobile application, related websites (including plan selection and billing pages), and services we provide in connection with Tō3 (collectively, the “**Service**”).
 
@@ -51,7 +51,7 @@ Your use is also subject to applicable **Apple App Store** or **Google Play** te
 
 ## 4. Accounts
 
-You need an account to use most features. You may sign in with **Google** or **Sign in with Apple**, as offered in the App.
+You need an account to create events, join live sessions, host, or use other account-linked features. Guests may browse public event listings without signing in, and a **UI preview** may show sample screens without live audio or billing. You may sign in with **Google** or **Sign in with Apple**, as offered in the App.
 
 You agree to:
 
@@ -65,7 +65,7 @@ You are responsible for activity under your account. You may **delete your accou
 
 ## 5. User content
 
-The Service lets you create and share **User Content**, including event titles, schedules, venue text, display names, invites, optional images, participation in **live audio sessions**, and audio included in an optional event recording.
+The Service lets you create and share **User Content**, including event titles, schedules, venue text, display names, invites, participation in **live audio sessions**, and audio included in an optional event recording. Tō3 does not currently support uploading event images or cover photos.
 
 You **retain ownership** of your User Content. By submitting User Content or joining a session, you grant us a worldwide, non-exclusive, royalty-free license to host, store, reproduce, display, transmit, and otherwise use that content to **operate, provide, secure, and improve the Service**. Examples include showing your display name in a room and routing audio through our infrastructure. Identifiable event recordings are kept for host download of that session. We do not send them to third-party AI training. A future research or AI use of an identifiable recording would require a separate explicit opt-in that is not part of this release.
 
