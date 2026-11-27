@@ -49,7 +49,6 @@ Depending on how you use Tō3, we may process:
 
 - **Event information** you create or join (for example, titles, schedules, venue or location text, roles, invites, lobby state).
 - **Session participation metadata** needed to operate rooms (for example, connection state, mute state, host/listener role).
-- **Optional event images** you upload.
 
 ### 3.3 Real-time audio and optional recordings
 
@@ -69,13 +68,13 @@ With your permission, the App may access:
 - **Contacts**: only when you use **Pick from contacts** to invite hosts. The App opens the system contact picker; we receive only the phone number or email you select for lookup—not your full address book in the background. iOS does not require a separate contacts permission for that one-shot picker.
 - **Notifications**: the system permission prompt appears when you tap **Notify me when live**, so we can alert you when that session starts.
 
-The App does **not** access the camera or photo library. Profile images from Google or Apple Sign-In may still appear when the provider shares them; the App does not let you pick or upload event cover photos.
+The App does **not** access the camera or photo library. TO3 does not currently let you select or upload images for events. Profile images from Google or Apple Sign-In may still appear when the provider shares them.
 
 The App may store **limited preferences** on your device (for example, sign-in state or UI choices).
 
 ### 3.5 Diagnostics and analytics
 
-- **Crash and stability data** (Firebase Crashlytics), used to diagnose failures and improve reliability (analytics / diagnostics—not advertising).
+- **Crash and stability data** (Firebase Crashlytics), used to diagnose failures and improve reliability. Crash reports from signed-in sessions may include your Firebase User ID, which links the report to your TO3 account.
 - **Product analytics** (Firebase Analytics / Google Analytics for Firebase) to understand aggregate usage and improve the App. These SDKs may process **device-level identifiers** needed for crash attribution and analytics.
 - **Push notification tokens** (Firebase Cloud Messaging) when you enable notifications.
 
