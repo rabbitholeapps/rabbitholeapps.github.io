@@ -73,7 +73,7 @@ function hrefFor(href: string) {
 <BaseLayout title={name} description={description ?? tagline}>
   <AppToc items={toc} />
   <article class="wrap app-page">
-    <div class="app-page-hero">
+    <div class:list={['app-page-hero', app.id === 'to3' && 'app-page-hero--compact']}>
       <a class="back" href={withBase('apps/')}>← All apps</a>
       <div class="app-page-hero__main">
         <div class="app-page-hero__brand">
@@ -85,8 +85,10 @@ function hrefFor(href: string) {
                 <span class="badge badge--accent">{label}</span>
               ))}
             </div>
-            <h1>{name}</h1>
-            <p class="lede">{tagline}</p>
+            <div class="app-page-hero__title">
+              <h1>{name}</h1>
+              <p class="lede">{tagline}</p>
+            </div>
           </div>
         </div>
         {

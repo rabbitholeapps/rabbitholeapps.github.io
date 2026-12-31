@@ -14,7 +14,10 @@ highlights:
   - No radio kits to charge, distribute, collect, or transport.
 cta:
   label: Get Tō3 on Google Play
-  href: https://play.google.com/store/apps/details?id=com.refopenmicapp.ref_open_mic
+  href: https://play.google.com/store/apps/details?id=com.refopenmicapp.ref_open_mic&hl=en_US
+extraLinks:
+  - label: Get Tō3 on the App Store
+    href: https://apps.apple.com/us/app/t%C5%8D3-live-clear-simple/id6763378346
 tocLabels:
   practice-communication-on-every-match: Communication
   what-a-crew-can-do: Features
@@ -28,7 +31,7 @@ crewCostComparison:
   optionalHeadsetCost: 100
   defaultCrews: 10
   defaultYears: 4
-logo: images/apps/to3/logo.png
+logo: images/apps/to3/logo-red.png
 screenshots:
   - src: images/apps/to3/store-live-room.png
     alt: Tō3 live room showing hosts and listeners communicating hands-free
@@ -79,4 +82,4 @@ Justin and Marquise have worked across community rugby, Major League Rugby, inte
 
 Tō3 started with rugby, but the same need exists for tour guides, stage crews, coaches working across several fields, and race officials. The shared problem is simple: people need to stay in sync while they move, and dedicated hardware limits who gets to participate.
 
-Android is available on Google Play. The App Store listing is in progress.
+Tō3 is available for iOS on the App Store and for Android on Google Play.
